@@ -1,0 +1,1 @@
+# entry-smoke-detector-five-stars
